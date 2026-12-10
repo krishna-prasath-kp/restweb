@@ -298,6 +298,10 @@ footer { background: #2f5d3a; color: #fff6e5; text-align: center; padding: 18px;
 }
 ```
 
+## WEBSITE URL : 
+
+https://restaurantwebsite-wasmer-app-deployments.wasmer.app/
+
 ## OUTPUT:
 
 <img width="1902" height="962" alt="image" src="https://github.com/user-attachments/assets/f8476c4a-96f5-4da4-ab49-4ec1eabc82d7" />
